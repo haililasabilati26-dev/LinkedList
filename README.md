@@ -1,0 +1,2 @@
+# LinkedList
+belajar LinkedList
